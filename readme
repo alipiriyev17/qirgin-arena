@@ -1,0 +1,50 @@
+# ⚔️ Battle Arena
+
+Bu layihə JavaScript ES6 Class istifadə edilərək hazırlanmış kiçik RPG döyüş sistemidir. Layihədə müxtəlif qəhrəmanlar yaradılır və onların döyüş nəticəsi hesablanır.
+
+---
+
+## 🎯 Tapşırığın əsas ideyası
+
+Bu layihədə məqsəd obyekt yönümlü proqramlaşdırmanın əsas anlayışlarını praktik şəkildə tətbiq etməkdir. Bütün sistem yalnız ES6 Class sintaksisindən istifadə olunaraq hazırlanıb.
+
+---
+
+## 📦 Layihənin tərkibi
+battle-arena/
+│
+├── arena.js
+└── README.md
+
+---
+
+## 🧩 İcra olunan hissələr
+
+- Character adlı baza class yaradılıb.
+- Warrior və Mage class-ları əlavə olunub.
+- Constructor vasitəsilə obyektlər yaradılıb.
+- Getter və Setter ilə məlumatlar yoxlanılıb.
+- attack() və castSpell() metodları yazılıb.
+- battle() static metodu vasitəsilə qalib müəyyən edilir.
+- describe() metodu ilə qəhrəman haqqında məlumat göstərilir.
+- Symbol.toPrimitive istifadə olunub.
+
+---
+
+## ▶️ İstifadə qaydası
+
+Layihə qovluğunda terminal açın və aşağıdakı əmri icra edin:
+node arena.js
+
+---
+
+## 📌 İstifadə olunan vasitələr
+
+- JavaScript (ES6)
+- Node.js
+
+---
+
+## ✍️ Hazırlayan
+
+Ali Piriyev
